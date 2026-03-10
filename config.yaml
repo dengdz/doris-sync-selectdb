@@ -1,0 +1,29 @@
+doris:
+  host: XXXXX
+  port: XXXXX
+  user: XXXXX
+  password: XXXXX
+
+selectdb:
+  host: XXXXX
+  port: XXXXX
+  user: XXXXX
+  password: XXXXX
+
+database: XXXXX
+
+oss:
+  bucket: XXXXX
+  endpoint: XXXXX
+  region: XXXXX
+  access_key: XXXXX
+  secret_key: XXXXX
+
+migration:
+  env: XXXXX
+  max_workers: XXXXX
+  retry_times: XXXXX
+  export_parallelism: XXXXX
+  load_parallelism: XXXXX
+  max_file_size: XXXXX
+  buckets_count: XXXXX
